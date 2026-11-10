@@ -1,0 +1,10 @@
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: default-deny-ingress
+  namespace: shop
+spec:
+  endpointSelector: {}
+  ingress:
+    - fromEntities:
+        - host
