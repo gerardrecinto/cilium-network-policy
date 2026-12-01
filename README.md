@@ -1,5 +1,7 @@
 # cilium-network-policy-lab
 
+**Live site:** [https://gerardrecinto.github.io/cilium-network-policy/](https://gerardrecinto.github.io/cilium-network-policy/)
+
 A local kind cluster running Cilium as the CNI with kube-proxy replaced, plus a small script that proves network policies change real traffic: default deny, then an L7 rule that lets one workload send `GET /` to another and nothing else.
 
 ## Run it
